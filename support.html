@@ -403,7 +403,7 @@
 
       <div class="reference">
         <div class="control">Close<small>× icon, top left</small></div>
-        <div class="desc"><p>Returns to the home screen. Your zoom, loop markers, and pick reset — the next video starts fresh.</p></div>
+        <div class="desc"><p>Closes the video and takes you straight back to your video list — the Photos picker reopens so you can choose another clip. Cancel the picker to land on the home screen instead. Your zoom and loop markers reset — the next video starts fresh.</p></div>
       </div>
 
       <div class="reference">
@@ -458,7 +458,7 @@
 
       <div class="reference">
         <div class="control">Save frame<small>camera icon</small></div>
-        <div class="desc"><p>Captures the current frame as a full-resolution JPEG and writes it to your Photos library. A brief confirmation appears on success.</p></div>
+        <div class="desc"><p>Captures what you can see of the current frame as a full-resolution JPEG and writes it to your Photos library. If you've zoomed or panned, only the visible part is saved. A brief confirmation appears on success.</p></div>
       </div>
 
       <div class="reference">
@@ -518,6 +518,7 @@
       <p>Pinch outward on the video to zoom in (up to 5×), pinch inward to zoom back out. The zoom anchors on the midpoint between your two fingers at the moment the pinch began, so the content you targeted stays under your fingers as they spread.</p>
       <p>Once zoomed, a two-finger drag moves the video within the frame — useful for zeroing in on a specific performer, hand position, or piece of equipment.</p>
       <p>If you pinch below about 1.05×, the view snaps back to 1× and recentres automatically.</p>
+      <p>Saving a frame while zoomed captures just the part you can see — see <a href="#frame">Saving a frame</a>.</p>
       <div class="tip">
         <strong>Tip</strong>
         Scrubbing still works while zoomed. Your one-finger drag reads speed from vertical position exactly as before — so you can pick a fine frame inside a zoomed region with the same gesture.
@@ -529,6 +530,7 @@
       <p>Scrub to the frame you want, show the controls (tap the video once if they're hidden), and tap the camera icon. Debriefed writes a full-resolution JPEG of exactly that frame into your Photos library.</p>
       <p>The first time you tap the camera, iOS will prompt for <em>Add Photos</em> permission — this is distinct from the read permission it asked for earlier when you picked the video, and it grants only the ability to <em>add</em> photos, not to read any others. Once granted, subsequent saves are silent.</p>
       <p>Frames are saved at the video's native resolution, including 4K.</p>
+      <p><strong>What you see is what you save.</strong> If you've pinched to zoom in or dragged the picture to re-centre it, the saved photo is cropped to exactly the part of the frame on screen. At 1× with the whole video in view, you get the full frame. The black bars around the video and the control bars are never included.</p>
     </section>
 
     <section id="orientation">
@@ -585,7 +587,7 @@
       <p>Debriefed can decode anything iOS natively supports — MP4 (H.264 / H.265), MOV, HEVC. If a clip plays in the stock Photos app, it'll play here. If it doesn't play in Photos either, the file is likely corrupt or uses an unsupported codec.</p>
 
       <h3>Does it remember the last video I watched?</h3>
-      <p>No. Every session starts from the home screen where you pick a clip. An earlier beta had a Resume feature but iOS's Photos sandboxing made it unreliable — it worked most of the time and silently failed the rest. Picking again is one tap, and we'd rather have a feature that's always right than one that mostly works.</p>
+      <p>No. Every session starts by picking a clip, and when you close a video the picker reopens so you can choose the next one. An earlier beta had a Resume feature but iOS's Photos sandboxing made it unreliable — it worked most of the time and silently failed the rest. Picking again is one tap, and we'd rather have a feature that's always right than one that mostly works.</p>
 
       <h3>Can I trim a clip in Debriefed?</h3>
       <p>Not in this version. Trim is on the roadmap but requires a custom native module (iOS has no high-level API that covers it well), which is a larger piece of work than the scrubber itself. In the meantime, the Photos app handles trimming, and Debriefed can pick up the trimmed output.</p>
@@ -608,7 +610,7 @@
     </section>
 
     <footer>
-      <span>Debriefed · v1.1</span>
+      <span>Debriefed · v1.2</span>
       <span>© 2026 David Haygarth</span>
     </footer>
   </main>
