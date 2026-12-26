@@ -70,6 +70,12 @@
     margin: 40px 0 16px;
   }
 
+  h3 {
+    font-weight: 800;
+    font-size: 17px;
+    margin: 24px 0 10px;
+  }
+
   p {
     margin: 0 0 16px;
     color: var(--text);
@@ -124,11 +130,19 @@
     <p>This is a deliberately short policy because there is very little to describe. Debriefed is a single-purpose video scrubbing tool that runs entirely on your device. It has no accounts, no servers, no analytics, and no tracking of any kind.</p>
 
     <h2>What Debriefed accesses on your device</h2>
+    <h3>iPhone</h3>
     <ul>
       <li><strong>Photos library — read:</strong> requested the first time you pick a video, so iOS can show you the video picker. The picked video is played back locally; nothing about it is transmitted anywhere.</li>
       <li><strong>Photos library — add-only:</strong> requested the first time you save a frame or a trimmed clip. Debriefed adds the photos or videos you save to your Photos library and accesses nothing else there.</li>
     </ul>
-    <p>These are the only permissions Debriefed ever requests. Both are iOS-native permission prompts; Debriefed cannot bypass them and never receives raw access beyond what you grant.</p>
+    <p>These are the only permissions Debriefed ever requests on iPhone. Both are iOS-native permission prompts; Debriefed cannot bypass them and never receives raw access beyond what you grant.</p>
+
+    <h3>Android</h3>
+    <ul>
+      <li><strong>Choosing a video:</strong> Debriefed uses Android's own photo picker, which needs no permission. Debriefed only sees the video you pick, and plays it on your device.</li>
+      <li><strong>Saving a frame or clip:</strong> on Android 13 and later this needs no permission. On older versions, Android asks for storage access the first time you save. Debriefed uses it only to save your photos and clips.</li>
+    </ul>
+    <p>The Android app also uses two permissions that Android grants without asking: one to vibrate the phone, and one that can keep it awake while a video plays. It does not have permission to use the internet.</p>
 
     <h2>What Debriefed does <em>not</em> do</h2>
     <ul>
@@ -140,7 +154,7 @@
     </ul>
 
     <h2>Children</h2>
-    <p>Debriefed is rated 4+ and contains no content that would be inappropriate for children. It does not knowingly collect any information from anyone, including children under 13.</p>
+    <p>Debriefed contains no content that would be inappropriate for children. It does not knowingly collect any information from anyone, including children under 13.</p>
 
     <h2>Changes to this policy</h2>
     <p>If this policy ever changes — for example if a future feature does require some form of data handling — the change will be documented here with the date updated, and a new version of the app will request any additional permissions needed.</p>
