@@ -349,6 +349,7 @@
         <li><a href="#ab">A / B loops</a></li>
         <li><a href="#zoom">Zoom and pan</a></li>
         <li><a href="#frame">Saving a frame</a></li>
+        <li><a href="#trim">Trimming a clip</a></li>
         <li><a href="#orientation">Orientation</a></li>
         <li><a href="#haptics">Haptic feedback</a></li>
         <li><a href="#settings">Settings</a></li>
@@ -376,7 +377,7 @@
         <li>To save a frame: scrub to the moment you want, show the controls, and tap the camera icon. iOS will ask once for permission to add to Photos; grant it, and the JPEG lands in your Photos library.</li>
       </ol>
       <div class="callout">
-        <p><strong>That's the whole app.</strong> Every other feature — A/B loops, zoom, rate change, frame-stepping — is optional polish on top of the core scrub gesture. You can ignore them entirely and still get what the app is built to do.</p>
+        <p><strong>That's the whole app.</strong> Every other feature — trimming, A/B loops, zoom, rate change, frame-stepping — is optional polish on top of the core scrub gesture. You can ignore them entirely and still get what the app is built to do.</p>
       </div>
     </section>
 
@@ -429,7 +430,7 @@
 
     <section id="bottom-bar">
       <h2>5. Bottom bar reference</h2>
-      <p>In portrait, the bottom bar runs full-width across the black band below the video. In landscape, it stacks into the right-hand margin.</p>
+      <p>In portrait, the bottom bar runs full-width across the black band below the video. In landscape, it stacks into the right-hand margin, and the scissors move to the left-hand margin under the loop icon.</p>
 
       <div class="reference">
         <div class="control">Jump to start<small>⏮ icon</small></div>
@@ -462,6 +463,11 @@
       </div>
 
       <div class="reference">
+        <div class="control">Trim<small>scissors icon</small></div>
+        <div class="desc"><p>Opens trim mode, where you can cut out a section of the video and save it as a new clip. See <a href="#trim">Trimming a clip</a>.</p></div>
+      </div>
+
+      <div class="reference">
         <div class="control">Playback rate<small>rate chip, e.g. 1×</small></div>
         <div class="desc"><p>Tap to cycle through 0.25×, 0.5×, 1×, 1.5×, 2×, 2.5×, 3×, 3.5×, 4×. Takes effect immediately for live playback; scrubbing speed is separate and set by your finger position.</p></div>
       </div>
@@ -478,7 +484,7 @@
 
       <div class="reference">
         <div class="control">Single tap</div>
-        <div class="desc"><p>Show or hide the control bars. Controls fade out on their own after a few seconds of inactivity.</p></div>
+        <div class="desc"><p>Show or hide the control bars. Controls fade out on their own after a few seconds of inactivity. In <a href="#trim">trim mode</a>, a tap plays or pauses the clip instead.</p></div>
       </div>
 
       <div class="reference">
@@ -533,15 +539,36 @@
       <p><strong>What you see is what you save.</strong> If you've pinched to zoom in or dragged the picture to re-centre it, the saved photo is cropped to exactly the part of the frame on screen. At 1× with the whole video in view, you get the full frame. The black bars around the video and the control bars are never included.</p>
     </section>
 
+    <section id="trim">
+      <h2>10. Trimming a clip</h2>
+      <p>Trim mode cuts out the section you want and saves it to Photos as a new video. Your original is never changed.</p>
+      <ol>
+        <li>Show the controls and tap the <strong>scissors</strong>. A strip of frames from your video appears below it, with an amber handle at each end.</li>
+        <li>Drag the handles to where the clip should start and end. The video shows the frame you're cutting at as you drag.</li>
+        <li>Tap the video or the play button to preview. Playback stops at the end handle.</li>
+        <li>Tap <strong>Save</strong>. Keep Debriefed open until you see <em>Clip saved to Photos</em>; longer clips take longer.</li>
+      </ol>
+      <p>Tap <strong>Cancel</strong> to leave without saving. The start time, clip length and end time are shown above the strip, to a hundredth of a second.</p>
+
+      <h3>Cutting on an exact frame</h3>
+      <p>On a long video, a small movement of a handle covers a lot of footage. For a precise cut, scrub on the video to the moment you want, then tap <strong>Set start</strong> or <strong>Set end</strong> to move that handle there.</p>
+
+      <div class="tip">
+        <strong>Tip</strong>
+        If you've already set both A and B, trim mode opens with the handles at those points, so you can loop a section first and then save it.
+      </div>
+      <p>If you haven't saved a frame or clip before, iOS will ask for permission to add to Photos. Zoom doesn't affect trimming: the clip always contains the whole picture.</p>
+    </section>
+
     <section id="orientation">
-      <h2>10. Orientation</h2>
+      <h2>11. Orientation</h2>
       <p>The home screen is always portrait.</p>
       <p>Inside the player, Debriefed locks the device orientation to match the video: <strong>landscape</strong> clips are played in landscape and <strong>portrait</strong> clips in portrait. You don't need to do anything — when a clip loads, the app rotates the phone to fit, and stays there for the duration of playback.</p>
       <p>This keeps the video filling as much of the screen as possible and puts the control bars where they belong (above/below in portrait, left/right in landscape) without you having to fight the device's auto-rotate.</p>
     </section>
 
     <section id="haptics">
-      <h2>11. Haptic feedback</h2>
+      <h2>12. Haptic feedback</h2>
       <p>Debriefed uses the Taptic Engine to make the interface feel physical rather than visual. You'll feel:</p>
       <ul>
         <li>A soft tick when a scrub starts, when it reverses direction, and whenever you tap a button or chip.</li>
@@ -552,7 +579,7 @@
     </section>
 
     <section id="settings">
-      <h2>12. Settings</h2>
+      <h2>13. Settings</h2>
       <p>Tap the small gear icon in the top-right of the home screen to open Settings. Your choices are saved automatically and persist across app launches.</p>
 
       <h3>Reverse direction</h3>
@@ -575,7 +602,7 @@
     </section>
 
     <section id="tips">
-      <h2>13. Tips &amp; troubleshooting</h2>
+      <h2>14. Tips &amp; troubleshooting</h2>
 
       <h3>Why is scrubbing faster near the bottom of the screen?</h3>
       <p>By design. Vertical position controls speed. High up = fine, low down = fast. This is the same metaphor as a variable-speed jog wheel on a professional video deck — you're not choosing "slow mode" or "fast mode" ahead of time, you're modulating it continuously with where your finger is.</p>
@@ -590,14 +617,14 @@
       <p>No. Every session starts by picking a clip, and when you close a video the picker reopens so you can choose the next one. An earlier beta had a Resume feature but iOS's Photos sandboxing made it unreliable — it worked most of the time and silently failed the rest. Picking again is one tap, and we'd rather have a feature that's always right than one that mostly works.</p>
 
       <h3>Can I trim a clip in Debriefed?</h3>
-      <p>Not in this version. Trim is on the roadmap but requires a custom native module (iOS has no high-level API that covers it well), which is a larger piece of work than the scrubber itself. In the meantime, the Photos app handles trimming, and Debriefed can pick up the trimmed output.</p>
+      <p>Yes, from version 1.3. Tap the scissors in the player — see <a href="#trim">Trimming a clip</a>. If you don't see them, update Debriefed from the App Store.</p>
 
       <h3>It feels slightly laggy when I scrub backward fast</h3>
       <p>Some codecs — particularly H.265 / HEVC — are heavily dependent on forward decode order, which makes backward seeks expensive. Debriefed rate-limits its seek calls to avoid piling up decoder work; the feel should be smooth on most devices and clips. If it's noticeably slow, try a short H.264 clip to confirm it's codec-specific and let me know.</p>
     </section>
 
     <section id="privacy">
-      <h2>14. Privacy</h2>
+      <h2>15. Privacy</h2>
       <div class="callout">
         <p>Debriefed has no accounts, no ads, no analytics, no tracking, and no network connections once installed. Your videos never leave your device.</p>
         <p>See the full <a href="privacy.html">privacy policy</a>.</p>
@@ -605,12 +632,12 @@
     </section>
 
     <section id="contact">
-      <h2>15. Contact</h2>
+      <h2>16. Contact</h2>
       <p>For support, bug reports, or feature requests, email <a href="mailto:vistas.promo-7e@icloud.com">vistas.promo-7e@icloud.com</a>.</p>
     </section>
 
     <footer>
-      <span>Debriefed · v1.2</span>
+      <span>Debriefed · v1.3</span>
       <span>© 2026 David Haygarth</span>
     </footer>
   </main>
