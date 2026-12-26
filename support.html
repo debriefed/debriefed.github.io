@@ -349,7 +349,7 @@
         <li><a href="#ab">A / B loops</a></li>
         <li><a href="#zoom">Zoom and pan</a></li>
         <li><a href="#frame">Saving a frame</a></li>
-        <li><a href="#trim">Trimming a clip</a></li>
+        <li><a href="#trim">Trimming clips</a></li>
         <li><a href="#orientation">Orientation</a></li>
         <li><a href="#haptics">Haptic feedback</a></li>
         <li><a href="#settings">Settings</a></li>
@@ -464,7 +464,7 @@
 
       <div class="reference">
         <div class="control">Trim<small>scissors icon</small></div>
-        <div class="desc"><p>Opens trim mode, where you can cut out a section of the video and save it as a new clip. See <a href="#trim">Trimming a clip</a>.</p></div>
+        <div class="desc"><p>Opens trim mode, where you can cut out one or more sections of the video and save each as a new clip. See <a href="#trim">Trimming clips</a>.</p></div>
       </div>
 
       <div class="reference">
@@ -540,8 +540,10 @@
     </section>
 
     <section id="trim">
-      <h2>10. Trimming a clip</h2>
-      <p>Trim mode cuts out the section you want and saves it to Photos as a new video. Your original is never changed.</p>
+      <h2>10. Trimming clips</h2>
+      <p>Trim mode cuts out the sections you want and saves each one to Photos as a new video. Your original is never changed.</p>
+
+      <h3>Save one clip</h3>
       <ol>
         <li>Show the controls and tap the <strong>scissors</strong>. A strip of frames from your video appears below it, with an amber handle at each end.</li>
         <li>Drag the handles to where the clip should start and end. The video shows the frame you're cutting at as you drag.</li>
@@ -550,14 +552,28 @@
       </ol>
       <p>Tap <strong>Cancel</strong> to leave without saving. The start time, clip length and end time are shown above the strip, to a hundredth of a second.</p>
 
+      <h3>Save several clips from one video</h3>
+      <ol>
+        <li>Set your first clip with the handles.</li>
+        <li>Scrub on the video to the next moment you want, outside the clips you've already set.</li>
+        <li>Tap <strong>+ Add clip</strong> (just <strong>+</strong> in landscape). A new clip appears there, up to five seconds long. Drag its handles to adjust it.</li>
+        <li>Repeat for as many clips as you need, then tap <strong>Save</strong>. The button shows how many clips you have, such as <strong>Save 3</strong>.</li>
+      </ol>
+      <p>Clips are numbered on the strip. Tap a clip, or use the arrows, to select it and move its handles. The bin removes the selected clip. Clips can't overlap, so a handle stops when it reaches the next one.</p>
+      <p>Each clip is saved as its own video, dated to the moment it was filmed. If any can't be saved, they stay on the strip so you can tap <strong>Save</strong> to try again.</p>
+
       <h3>Cutting on an exact frame</h3>
-      <p>On a long video, a small movement of a handle covers a lot of footage. For a precise cut, scrub on the video to the moment you want, then tap <strong>Set start</strong> or <strong>Set end</strong> to move that handle there.</p>
+      <p>On a long video, a small movement of a handle covers a lot of footage. There are two ways to be precise:</p>
+      <ul>
+        <li><strong>Hold to zoom.</strong> Hold a handle still for half a second. The strip zooms in around it, so you can keep dragging in much finer steps. Drag to the end of the strip to scroll it, and let go to zoom back out.</li>
+        <li><strong>Scrub to it.</strong> Scrub on the video to the moment you want, then tap <strong>Set start</strong> or <strong>Set end</strong> to move that handle there.</li>
+      </ul>
 
       <div class="tip">
         <strong>Tip</strong>
         If you've already set both A and B, trim mode opens with the handles at those points, so you can loop a section first and then save it.
       </div>
-      <p>If you haven't saved a frame or clip before, iOS will ask for permission to add to Photos. Zoom doesn't affect trimming: the clip always contains the whole picture.</p>
+      <p>If you haven't saved a frame or clip before, iOS will ask for permission to add to Photos. Zooming the picture doesn't affect trimming: a clip always contains the whole picture.</p>
     </section>
 
     <section id="orientation">
@@ -617,7 +633,7 @@
       <p>No. Every session starts by picking a clip, and when you close a video the picker reopens so you can choose the next one. An earlier beta had a Resume feature but iOS's Photos sandboxing made it unreliable — it worked most of the time and silently failed the rest. Picking again is one tap, and we'd rather have a feature that's always right than one that mostly works.</p>
 
       <h3>Can I trim a clip in Debriefed?</h3>
-      <p>Yes, from version 1.3. Tap the scissors in the player — see <a href="#trim">Trimming a clip</a>. If you don't see them, update Debriefed from the App Store.</p>
+      <p>Yes, from version 1.3. Tap the scissors in the player — see <a href="#trim">Trimming clips</a>. You can cut several clips from one video. If you don't see them, update Debriefed from the App Store.</p>
 
       <h3>It feels slightly laggy when I scrub backward fast</h3>
       <p>Some codecs — particularly H.265 / HEVC — are heavily dependent on forward decode order, which makes backward seeks expensive. Debriefed rate-limits its seek calls to avoid piling up decoder work; the feel should be smooth on most devices and clips. If it's noticeably slow, try a short H.264 clip to confirm it's codec-specific and let me know.</p>
