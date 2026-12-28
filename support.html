@@ -80,7 +80,7 @@
         <li>Open Debriefed. Tap <strong>Choose a video</strong>. iOS will ask for permission to read your Photos library — this is required for the picker to show you anything. Grant it.</li>
         <li>Pick any video. It loads straight into the player.</li>
         <li>Drag your finger across the video to scrub. Try a slow drag near the top of the screen, then the same drag near the bottom, to feel how vertical position changes your speed.</li>
-        <li>Tap the video once to show the control bars. Tap again to hide them.</li>
+        <li>Tap the video to show or hide the control bars.</li>
         <li>To save a frame: scrub to the moment you want, show the controls, and tap the camera icon. iOS will ask once for permission to add to Photos; grant it, and the JPEG lands in your Photos library.</li>
       </ol>
       <div class="callout">
@@ -99,7 +99,7 @@
       <p>The key thing to notice: you can change speed mid-gesture without lifting your finger. Start fast at the bottom to land somewhere in the ballpark, then slide your finger up the screen to slow down and pick the exact frame. It's one continuous motion.</p>
       <div class="tip">
         <strong>Tip</strong>
-        A compact HUD appears at the top of the video while you scrub, showing the current speed multiplier, the elapsed time, and an amber progress fill. Any A/B markers you've set are drawn on the progress track as small green tabs.
+        While you scrub, a small display shows your speed, the time and an amber progress bar. It's above the video in portrait and to the left of it in landscape. Any A/B markers you've set are shown on the progress bar as small green tabs.
       </div>
       <p>The gesture area is clipped to the video rectangle. The black letterbox bands above and below (in portrait) or left and right (in landscape) are where the controls live, and dragging there won't accidentally start a scrub.</p>
       <p>If you'd rather drag right to go backward and drag left to go forward, the direction can be flipped in <a href="#settings">Settings</a>.</p>
@@ -188,7 +188,7 @@
 
       <div class="reference">
         <div class="control">One-finger drag</div>
-        <div class="desc"><p>Scrub (see <a href="#scrub">section 3</a>).</p></div>
+        <div class="desc"><p>Scrub. See <a href="#scrub">The scrub gesture</a>.</p></div>
       </div>
 
       <div class="reference">
@@ -225,7 +225,7 @@
         <li>Scrub to the end. Tap <strong>B</strong>.</li>
         <li>Tap the loop icon to enable looping, then press play.</li>
       </ol>
-      <p>Playback will jump back to A each time it passes B. You can move a marker by tapping it again at a new time. Long-press a marker to clear it.</p>
+      <p>Playback will jump back to A each time it passes B. You can move a marker by tapping it again at a new time. Long-press a marker to clear it, or long-press the loop icon to clear both.</p>
       </section>
 
       <section id="zoom">
@@ -266,7 +266,7 @@
         <li>Move the white line to where the clip should begin and tap <strong>Set start</strong>. The strip zooms in around it.</li>
         <li>Move the white line to where the clip should finish and tap <strong>Set end</strong>.</li>
         <li>Tap the video or the play button to preview. Inside a clip, playback stops at its end.</li>
-        <li>Tap <strong>Save</strong>. Keep Debriefed open until you see <em>Clip saved to Photos</em>; longer clips take longer.</li>
+        <li>Tap <strong>Save</strong>. Keep Debriefed open until you see <em>Clip saved to Photos</em>. Longer clips take longer.</li>
       </ol>
       <p>You can also drag the amber handles straight to where you want them. The button to use next is highlighted. Tap <strong>Cancel</strong> to leave without saving.</p>
 
@@ -305,7 +305,7 @@
       <section id="orientation">
       <h2>Orientation</h2>
       <p>The home screen is always portrait.</p>
-      <p>Inside the player, Debriefed locks the device orientation to match the video: <strong>landscape</strong> clips are played in landscape and <strong>portrait</strong> clips in portrait. You don't need to do anything — when a clip loads, the app rotates the phone to fit, and stays there for the duration of playback.</p>
+      <p>Inside the player, Debriefed locks the device orientation to match the video: <strong>landscape</strong> clips are played in landscape and <strong>portrait</strong> clips in portrait. You don't need to do anything — the picture turns to fit when the video loads, and stays that way until you close it.</p>
       <p>This keeps the video filling as much of the screen as possible and puts the control bars where they belong (above/below in portrait, left/right in landscape) without you having to fight the device's auto-rotate.</p>
       </section>
 
@@ -315,9 +315,10 @@
       <ul>
         <li>A soft tick when a scrub starts, when it reverses direction, and whenever you tap a button or chip.</li>
         <li>A firmer thud when your scrub hits the start or end of the clip.</li>
-        <li>A light selection tick when a frame save succeeds and when the playback rate changes.</li>
+        <li>A distinct buzz when a frame or clip has been saved, or when something couldn't be done.</li>
+        <li>In trim mode, ticks and bumps as you set, add, zoom and undo.</li>
       </ul>
-      <p>Haptics are iPhone-only and will be silent on iPad or in the iOS Simulator. The overall intensity (off, light, medium, firm) can be adjusted in <a href="#settings">Settings</a>.</p>
+      <p>The overall intensity (off, light, medium, firm) can be adjusted in <a href="#settings">Settings</a>.</p>
       </section>
 
       <section id="settings">
@@ -331,8 +332,8 @@
       <p>Choose between four levels:</p>
       <ul>
         <li><strong>Off</strong> — no Taptic Engine feedback at all.</li>
-        <li><strong>Light</strong> — every interaction uses a quiet selection tick. Bound bumps and frame saves don't punch any harder than a button tap.</li>
-        <li><strong>Medium</strong> — the default. Scrub ticks stay quiet; impacts (frame skip, hitting the start or end of a clip) feel noticeably firmer.</li>
+        <li><strong>Light</strong> — ticks and bumps all become the same quiet tick. The buzz when something is saved stays the same.</li>
+        <li><strong>Medium</strong> — the default. Scrub ticks stay quiet; bumps (double-tap skips, hitting the start or end of a video) feel noticeably firmer.</li>
         <li><strong>Firm</strong> — selection ticks become a soft impact, and impacts become a heavy thud. Best for users who want unmissable feedback.</li>
       </ul>
 
@@ -348,9 +349,6 @@
 
       <h3>Why is scrubbing faster near the bottom of the screen?</h3>
       <p>By design. Vertical position controls speed. High up = fine, low down = fast. This is the same metaphor as a variable-speed jog wheel on a professional video deck — you're not choosing "slow mode" or "fast mode" ahead of time, you're modulating it continuously with where your finger is.</p>
-
-      <h3>A clip looks slightly washed out</h3>
-      <p>You're likely looking at an HDR clip on the iOS Simulator, which doesn't render HDR colour correctly. On a real iPhone it'll look right.</p>
 
       <h3>My video won't play</h3>
       <p>Debriefed can decode anything iOS natively supports — MP4 (H.264 / H.265), MOV, HEVC. If a clip plays in the stock Photos app, it'll play here. If it doesn't play in Photos either, the file is likely corrupt or uses an unsupported codec.</p>
