@@ -170,10 +170,22 @@ function scrubDemo(demo) {
     requestAnimationFrame(step);
   };
 
+  const seen = (options) => new Promise((done) => {
+    const watcher = new IntersectionObserver((entries) => {
+      if (!entries.some((e) => e.isIntersecting)) return;
+      watcher.disconnect();
+      done();
+    }, options);
+    watcher.observe(video);
+  });
+
   show(1);
   (async () => {
+    // The demo is well down the page, so only fetch its frames on the way there.
+    await seen({ rootMargin: '1000px' });
     await load(0);
     await Promise.all(TIMES.slice(1).map((_, i) => load(i + 1)));
+    await seen({ threshold: 0.5 });
     if (!touched && !matchMedia('(prefers-reduced-motion: reduce)').matches) demonstrate();
   })();
 }
