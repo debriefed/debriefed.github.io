@@ -164,75 +164,12 @@ h1, h2, h3 { font-weight: 800; text-wrap: balance; margin: 0; }
   .hero-shot picture { margin-inline: calc(var(--gutter) * -1); border-width: 1px 0; border-radius: 0; }
 }
 
-/* Scrub demo: laid out like the app in landscape */
-
-.demo { grid-column: 1 / -1; min-width: 0; margin: clamp(16px, 3vw, 40px) 0 0; }
-
-.demo-phone {
-  position: relative;
-  display: grid;
-  grid-template-columns: 9% 1fr 9%;
-  aspect-ratio: 2796 / 1290;
-  background: #000;
-  border: 1px solid rgba(240, 237, 229, 0.3);
-  border-radius: clamp(28px, 4.6vw, 58px);
-  overflow: hidden;
-}
-
-.demo-hud, .demo-scale {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  align-items: center;
-  padding: clamp(20px, 3vw, 40px) 4px;
-  font-size: 14px;
-  font-variant-numeric: tabular-nums;
-}
-.demo-speed { font-weight: 800; font-size: clamp(15px, 1.7vw, 20px); }
-.demo-time { text-align: center; line-height: 1.35; margin-top: auto; }
-.demo-time span { display: block; color: var(--muted); }
-.demo-progress { width: 70%; height: 3px; margin-top: 10px; background: rgba(240, 237, 229, 0.2); border-radius: 2px; overflow: hidden; }
-.demo-progress i { display: block; height: 100%; width: 100%; background: var(--amber); transform-origin: left; transform: scaleX(0); }
-.demo-scale { color: var(--muted); font-size: 13px; }
-
-.demo-video { position: relative; cursor: ew-resize; touch-action: pan-y; user-select: none; -webkit-user-select: none; background: #123; overflow: hidden; }
-.demo-video img, .demo-video canvas { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.demo-video:focus-visible { outline-offset: -4px; }
-
-.demo-finger {
-  position: absolute;
-  width: 46px;
-  height: 46px;
-  margin: -23px 0 0 -23px;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.28);
-  border: 2px solid rgba(255, 255, 255, 0.85);
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 200ms;
-}
-.demo-finger.on { opacity: 1; }
-
-.demo figcaption { margin-top: 16px; display: flex; justify-content: space-between; gap: 4px 32px; flex-wrap: wrap; font-size: 15px; }
-.demo figcaption span { color: var(--muted); }
-
-@media (max-width: 800px) {
-  /* Like the app in portrait: readout above, picture edge to edge. */
-  .demo { margin-inline: calc(var(--gutter) * -1); }
-  .demo-phone { grid-template-columns: 1fr; aspect-ratio: auto; border-width: 1px 0; border-radius: 0; }
-  .demo-hud { flex-direction: row; padding: 12px var(--gutter); }
-  .demo-time { display: flex; gap: 6px; margin: 0; }
-  .demo-progress { position: absolute; left: 0; top: 48px; width: 100%; margin: 0; border-radius: 0; z-index: 1; }
-  .demo-hud { height: 48px; }
-  .demo-scale { display: none; }
-  .demo-video { aspect-ratio: 4 / 4.3; max-height: 68vh; width: 100%; }
-  .demo figcaption { padding: 0 var(--gutter); }
-}
-
 /* Sections */
 
 .band { padding-top: var(--gap); }
 
+.scrub-shot { grid-column: 1 / -1; min-width: 0; margin: clamp(16px, 3vw, 40px) 0 0; }
+.scrub-shot figcaption { margin-top: 16px; font-size: 15px; color: var(--muted); }
 .speed { display: grid; grid-template-columns: 1fr 1fr; gap: 40px clamp(40px, 7vw, 112px); align-items: center; }
 
 .dial { display: grid; grid-template-columns: auto 1fr; gap: 0 20px; list-style: none; padding: 0; margin: 36px 0 0; }
@@ -246,7 +183,7 @@ h1, h2, h3 { font-weight: 800; text-wrap: balance; margin: 0; }
 .phone { border: 1px solid rgba(240, 237, 229, 0.3); border-radius: clamp(28px, 3.6vw, 46px); overflow: hidden; background: #000; }
 .phone.wide { border-radius: clamp(18px, 4vw, 52px); }
 .phone img { width: 100%; }
-.speed .phone { max-width: 360px; justify-self: center; width: 100%; }
+.speed > .phone { max-width: 360px; justify-self: center; width: 100%; }
 
 /* A strip of frames with one clip selected, as in trim mode */
 
@@ -269,7 +206,7 @@ h1, h2, h3 { font-weight: 800; text-wrap: balance; margin: 0; }
 
 @media (max-width: 800px) {
   .speed { grid-template-columns: minmax(0, 1fr); }
-  .speed .phone { max-width: 280px; }
+  .speed > .phone { max-width: 280px; }
 }
 @media (max-width: 640px) {
   .trim-shots { grid-template-columns: 1fr; gap: 40px; }
