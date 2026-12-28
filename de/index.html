@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Debriefed: Videos auf dem iPhone mit variabler Geschwindigkeit durchsuchen</title>
+<meta name="description" content="Ziehe einen Finger über ein Video, um dich darin zu bewegen. Oben ist es langsam und genau, unten schnell. Clips schneiden, Schleifen abspielen und Einzelbilder sichern.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Debriefed: Videos auf dem iPhone mit variabler Geschwindigkeit durchsuchen">
+<meta property="og:description" content="Ziehe einen Finger über ein Video, um dich darin zu bewegen. Oben ist es langsam und genau, unten schnell. Clips schneiden, Schleifen abspielen und Einzelbilder sichern.">
+<meta property="og:image" content="https://debriefed.github.io/img/share.jpg">
+<meta property="og:url" content="https://debriefed.github.io/de/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/icon-180.png" type="image/png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@900&family=Manrope:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<script src="../site.js"></script>
+<!-- alternates -->
+<link rel="canonical" href="https://debriefed.github.io/de/">
+<link rel="alternate" hreflang="en" href="https://debriefed.github.io/">
+<link rel="alternate" hreflang="fr" href="https://debriefed.github.io/fr/">
+<link rel="alternate" hreflang="de" href="https://debriefed.github.io/de/">
+<link rel="alternate" hreflang="es" href="https://debriefed.github.io/es/">
+<link rel="alternate" hreflang="pt" href="https://debriefed.github.io/pt/">
+<link rel="alternate" hreflang="it" href="https://debriefed.github.io/it/">
+<link rel="alternate" hreflang="ru" href="https://debriefed.github.io/ru/">
+<link rel="alternate" hreflang="x-default" href="https://debriefed.github.io/">
+<!-- /alternates -->
+</head>
+<body>
+<a class="skip" href="#content">Zum Inhalt springen</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Debriefed-Startseite">debrief<span class="ed">ed</span></a>
+    <button class="menu-button" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav class="menu" id="menu" aria-label="Hauptmenü">
+      <a href="#scrub">Scrubben</a>
+      <a href="#tunnel">Windtunnel</a>
+      <a href="#trim">Schneiden</a>
+      <a href="#controls">Bedienung</a>
+      <a href="support.html">Handbuch</a>
+      <a href="privacy.html">Datenschutz</a>
+      <a class="get" href="https://apps.apple.com/app/id6763054415">App laden</a>
+    </nav>
+    <!-- languages -->
+    <details class="languages">
+      <summary aria-label="Sprache: Deutsch"><img src="../img/flags/de.svg" width="24" height="16" alt="">Deutsch</summary>
+      <ul>
+        <li><a href="../" lang="en" hreflang="en"><img src="../img/flags/en.svg" width="24" height="16" alt="">English</a></li>
+        <li><a href="../fr/" lang="fr" hreflang="fr"><img src="../img/flags/fr.svg" width="24" height="16" alt="">Français</a></li>
+        <li><a href="../de/" lang="de" hreflang="de" aria-current="true"><img src="../img/flags/de.svg" width="24" height="16" alt="">Deutsch</a></li>
+        <li><a href="../es/" lang="es" hreflang="es"><img src="../img/flags/es.svg" width="24" height="16" alt="">Español</a></li>
+        <li><a href="../pt/" lang="pt" hreflang="pt"><img src="../img/flags/pt.svg" width="24" height="16" alt="">Português</a></li>
+        <li><a href="../it/" lang="it" hreflang="it"><img src="../img/flags/it.svg" width="24" height="16" alt="">Italiano</a></li>
+        <li><a href="../ru/" lang="ru" hreflang="ru"><img src="../img/flags/ru.svg" width="24" height="16" alt="">Русский</a></li>
+      </ul>
+    </details>
+    <!-- /languages -->
+  </div>
+</header>
+<main id="content">
+  <section class="hero wrap">
+    <div class="hero-top">
+      <h1 class="wordmark">debrie<span class="f">f</span><span class="ed">ed</span></h1>
+      <div class="hero-copy">
+        <p class="tagline">jedes Bild in Reichweite,<br><strong>jedes Bild besprochen</strong></p>
+        <p>Die App für alle, die Videos genau auswerten. Ziehe einen Finger, um dich durch die Zeit zu bewegen, und schiebe ihn nach oben oder unten, um das Tempo zu ändern.</p>
+        <div class="hero-actions"><a class="button" href="https://apps.apple.com/app/id6763054415">Im App Store laden</a><span class="requires">iOS 16.4 oder neuer · App auf Englisch</span></div>
+      </div>
+    </div>
+
+    <figure class="hero-shot">
+      <picture class="phone wide">
+        <source media="(max-width: 640px)" srcset="../img/trim-hero-small.webp" width="1100" height="878">
+        <img src="../img/trim-hero.webp" width="2000" height="923" fetchpriority="high" alt="Schnittmodus über einem Fallschirmsprung-Video, mit fünf nummerierten Clips auf dem Streifen und der Taste Save 5">
+      </picture>
+      <figcaption><strong>Fünf Clips aus einem Video, zusammen gesichert.</strong> <span>Auf dem Streifen markieren, dann einmal tippen.</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="band wrap speed" id="scrub">
+    <div>
+      <h2 class="display">Dein Finger bestimmt das Tempo</h2>
+      <p class="lead">Nach rechts ziehen geht vorwärts, nach links zurück. Wie hoch dein Finger auf dem Bild ist, bestimmt, wie schnell sich das Video bewegt.</p>
+      <p class="lead">Beginne unten, um schnell zur richtigen Stelle zu kommen. Schiebe den Finger dann nach oben, ohne ihn abzuheben, und gehe Bild für Bild weiter.</p>
+    </div>
+    <ul class="dial">
+      <li><b>0.05×</b><span>Oben. Triff genau das richtige Bild.</span></li>
+      <li><b>0.4×</b><span>Mitte. Verfolge eine Bewegung genau.</span></li>
+      <li><b>3×</b><span>Unten. Schnell durch ein langes Video.</span></li>
+    </ul>
+    <figure class="scrub-shot">
+      <div class="phone wide"><img src="../img/freefall.webp" width="1800" height="830" loading="lazy" alt="Scrubben durch ein Fallschirmsprung-Video im Querformat, mit 0.52× und der Zeit neben dem Bild"></div>
+      <figcaption>Während du ziehst, stehen Tempo und Position im Video neben dem Bild.</figcaption>
+    </figure>
+  </section>
+
+  <section class="band wrap speed tunnel" id="tunnel">
+    <div>
+      <h2 class="display">Hol mehr aus jeder Tunnel-Session</h2>
+      <p class="lead">Filme einen Flug mit dem Handy und besprich ihn noch vor dem nächsten. Alle sehen, was passiert ist, solange es noch frisch ist.</p>
+      <dl class="points">
+        <div><dt>Finde den genauen Moment</dt><dd>Geh zurück an die Stelle, an der ein Move schiefging, und sieh ihn dir Bild für Bild an.</dd></div>
+        <div><dt>Sieh es dir noch mal an</dt><dd>Wiederhole einen Übergang, bis ihn alle gesehen haben, bis hinunter zu einem Viertel des normalen Tempos.</dd></div>
+        <div><dt>Behalte das Beste</dt><dd>Teile eine ganze Session in einzelne Clips, einen pro Flug oder Move.</dd></div>
+      </dl>
+    </div>
+    <div class="phone"><img src="../img/trim-portrait.webp" width="780" height="1691" loading="lazy" alt="Zwei Personen fliegen im Windtunnel, darunter zwei markierte Clips auf dem Streifen und die Taste Save 2"></div>
+  </section>
+
+  <section class="band" id="trim">
+    <div class="strip" aria-hidden="true"><img src="../img/scrub/01.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/02.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/04.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/07.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/10.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/12.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/17.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/21.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/24.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/28.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/33.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/37.webp" alt="" width="960" height="540" loading="lazy"><b style="left:4%;width:13%"><span>1</span></b><b style="left:24%;width:13%"><span>2</span></b><b class="on" style="left:44%;width:24%"><span>3</span></b><b style="left:76%;width:16%"><span>4</span></b></div>
+    <div class="wrap">
+      <div class="trim-head">
+        <h2 class="display">Behalte, was zählt</h2>
+        <p class="lead">Markiere in einem Video so viele Clips, wie du willst, und sichere sie alle zusammen in Fotos. Das Original bleibt unverändert.</p>
+      </div>
+      <div class="trim-shots">
+        <figure>
+          <div class="phone wide"><img src="../img/trim-whole.webp" width="1600" height="739" loading="lazy" alt="Gerade geöffneter Schnittmodus, das ganze Video ist ausgewählt und Set start hervorgehoben"></div>
+          <figcaption><strong>Finde den Moment</strong> Zieh die weiße Linie zum richtigen Bild und tippe dann auf Set start (Anfang) und Set end (Ende).</figcaption>
+        </figure>
+        <figure>
+          <div class="phone wide"><img src="../img/trim-add.webp" width="1600" height="739" loading="lazy" alt="Fünf Clips auf dem Streifen, der fünfte ist ausgewählt"></div>
+          <figcaption><strong>Mehr hinzufügen, dann alle sichern</strong> Tippe auf + Add clip und zieh den neuen Clip an seinen Platz. Ein Tipp sichert jeden Clip als eigenes Video in Fotos.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band wrap" id="controls">
+    <h2 class="display">Bedienung, die das Bild frei lässt</h2>
+    <p class="lead">Die Tasten liegen in den schwarzen Streifen neben dem Video, wenn dort Platz ist, und verschwinden beim Ansehen.</p>
+    <div class="phone wide controls-shot"><img src="../img/controls.webp" width="1800" height="830" loading="lazy" alt="Debriefed im Querformat, mit Tasten in den schwarzen Streifen links und rechts von einem Fallschirmsprung-Video"></div>
+    <dl class="tools">
+      <div><dt>Bild für Bild</dt><dd>Geh jeweils ein Bild vor oder zurück.</dd></div>
+      <div><dt>A/B-Schleife</dt><dd>Markiere zwei Punkte und wiederhole den Teil dazwischen.</dd></div>
+      <div><dt>Abspieltempo</dt><dd>Spiele mit 0.25× bis 4× ab.</dd></div>
+      <div><dt>Einzelbild sichern</dt><dd>Sichere das, was du siehst, in voller Auflösung in Fotos.</dd></div>
+      <div><dt>Zoom</dt><dd>Vergrößere mit zwei Fingern bis 5× und scrubbe dabei weiter.</dd></div>
+      <div><dt>Haptik</dt><dd>Spüre einen Tick, wenn du die Richtung wechselst oder das Ende erreichst.</dd></div>
+    </dl>
+  </section>
+
+  <section class="photo-band" id="private">
+    <img src="../img/exit.webp" width="1900" height="1075" loading="lazy" alt="Fallschirmspringer in der Tür eines Flugzeugs, kurz vor dem Absprung">
+    <div class="wrap">
+      <h2 class="display">Deine Videos bleiben auf deinem Handy</h2>
+      <p class="lead">Debriefed verbindet sich nie mit dem Internet. Kein Konto, kein Tracking, kein Hochladen. <a href="privacy.html">Datenschutzerklärung lesen</a></p>
+    </div>
+  </section>
+
+  <section class="band wrap help" id="help">
+    <div>
+      <h2 class="display">Lerne jede Funktion kennen</h2>
+      <p class="lead">Das Handbuch erklärt jede Taste und jede Geste. Wenn du nicht weiterkommst, <a href="mailto:vistas.promo-7e@icloud.com">schreib eine E-Mail</a>.</p>
+    </div>
+    <ul class="chapters">
+        <li><a href="support.html#start">Erste Schritte</a></li>
+        <li><a href="support.html#scrub">Die Scrub-Geste</a></li>
+        <li><a href="support.html#top-bar">Die obere Leiste</a></li>
+        <li><a href="support.html#bottom-bar">Die untere Leiste</a></li>
+        <li><a href="support.html#on-video">Gesten auf dem Video</a></li>
+        <li><a href="support.html#ab">A/B-Schleifen</a></li>
+        <li><a href="support.html#zoom">Zoomen und verschieben</a></li>
+        <li><a href="support.html#frame">Ein Einzelbild sichern</a></li>
+        <li><a href="support.html#trim">Clips schneiden</a></li>
+        <li><a href="support.html#orientation">Ausrichtung</a></li>
+        <li><a href="support.html#haptics">Haptisches Feedback</a></li>
+        <li><a href="support.html#settings">Einstellungen</a></li>
+        <li><a href="support.html#tips">Tipps und Hilfe</a></li>
+    </ul>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 David Haygarth</span>
+    <nav aria-label="Fußzeile">
+      <a href="support.html">Handbuch</a>
+      <a href="privacy.html">Datenschutz</a>
+      <a href="mailto:vistas.promo-7e@icloud.com">Kontakt</a>
+      <a href="https://apps.apple.com/app/id6763054415">App Store</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

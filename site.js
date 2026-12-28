@@ -16,6 +16,22 @@ addEventListener('DOMContentLoaded', () => {
     }
   });
 
+  // Changing language keeps your place on the page.
+  const languages = document.querySelector('.languages');
+  languages.addEventListener('click', (e) => {
+    const a = e.target.closest('a');
+    if (a) a.hash = location.hash;
+  });
+  addEventListener('click', (e) => {
+    if (!languages.contains(e.target)) languages.open = false;
+  });
+  addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && languages.open) {
+      languages.open = false;
+      languages.querySelector('summary').focus();
+    }
+  });
+
   const toc = document.querySelector('.toc');
   if (toc) contents(toc);
 });

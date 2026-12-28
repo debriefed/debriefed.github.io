@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Debriefed: recorre vídeos a velocidad variable en el iPhone</title>
+<meta name="description" content="Desliza un dedo sobre un vídeo para recorrerlo. Arriba es lento y preciso; abajo, rápido. Recorta clips, repite en bucle y guarda fotogramas.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Debriefed: recorre vídeos a velocidad variable en el iPhone">
+<meta property="og:description" content="Desliza un dedo sobre un vídeo para recorrerlo. Arriba es lento y preciso; abajo, rápido. Recorta clips, repite en bucle y guarda fotogramas.">
+<meta property="og:image" content="https://debriefed.github.io/img/share.jpg">
+<meta property="og:url" content="https://debriefed.github.io/es/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/icon-180.png" type="image/png">
+<link rel="apple-touch-icon" href="../img/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@900&family=Manrope:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../site.css">
+<script src="../site.js"></script>
+<!-- alternates -->
+<link rel="canonical" href="https://debriefed.github.io/es/">
+<link rel="alternate" hreflang="en" href="https://debriefed.github.io/">
+<link rel="alternate" hreflang="fr" href="https://debriefed.github.io/fr/">
+<link rel="alternate" hreflang="de" href="https://debriefed.github.io/de/">
+<link rel="alternate" hreflang="es" href="https://debriefed.github.io/es/">
+<link rel="alternate" hreflang="pt" href="https://debriefed.github.io/pt/">
+<link rel="alternate" hreflang="it" href="https://debriefed.github.io/it/">
+<link rel="alternate" hreflang="ru" href="https://debriefed.github.io/ru/">
+<link rel="alternate" hreflang="x-default" href="https://debriefed.github.io/">
+<!-- /alternates -->
+</head>
+<body>
+<a class="skip" href="#content">Ir al contenido</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Inicio de Debriefed">debrief<span class="ed">ed</span></a>
+    <button class="menu-button" type="button" aria-label="Menú" aria-expanded="false" aria-controls="menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="#scrub">Recorrer</a>
+      <a href="#tunnel">Túnel de viento</a>
+      <a href="#trim">Recortar</a>
+      <a href="#controls">Controles</a>
+      <a href="support.html">Manual</a>
+      <a href="privacy.html">Privacidad</a>
+      <a class="get" href="https://apps.apple.com/app/id6763054415">Obtener la app</a>
+    </nav>
+    <!-- languages -->
+    <details class="languages">
+      <summary aria-label="Idioma: Español"><img src="../img/flags/es.svg" width="24" height="16" alt="">Español</summary>
+      <ul>
+        <li><a href="../" lang="en" hreflang="en"><img src="../img/flags/en.svg" width="24" height="16" alt="">English</a></li>
+        <li><a href="../fr/" lang="fr" hreflang="fr"><img src="../img/flags/fr.svg" width="24" height="16" alt="">Français</a></li>
+        <li><a href="../de/" lang="de" hreflang="de"><img src="../img/flags/de.svg" width="24" height="16" alt="">Deutsch</a></li>
+        <li><a href="../es/" lang="es" hreflang="es" aria-current="true"><img src="../img/flags/es.svg" width="24" height="16" alt="">Español</a></li>
+        <li><a href="../pt/" lang="pt" hreflang="pt"><img src="../img/flags/pt.svg" width="24" height="16" alt="">Português</a></li>
+        <li><a href="../it/" lang="it" hreflang="it"><img src="../img/flags/it.svg" width="24" height="16" alt="">Italiano</a></li>
+        <li><a href="../ru/" lang="ru" hreflang="ru"><img src="../img/flags/ru.svg" width="24" height="16" alt="">Русский</a></li>
+      </ul>
+    </details>
+    <!-- /languages -->
+  </div>
+</header>
+<main id="content">
+  <section class="hero wrap">
+    <div class="hero-top">
+      <h1 class="wordmark">debrie<span class="f">f</span><span class="ed">ed</span></h1>
+      <div class="hero-copy">
+        <p class="tagline">cada fotograma a tu alcance,<br><strong>cada fotograma analizado</strong></p>
+        <p>La app para quienes estudian sus vídeos. Desliza un dedo para moverte en el tiempo, y súbelo o bájalo para cambiar la velocidad.</p>
+        <div class="hero-actions"><a class="button" href="https://apps.apple.com/app/id6763054415">Descargar en el App Store</a><span class="requires">iOS 16.4 o posterior · app en inglés</span></div>
+      </div>
+    </div>
+
+    <figure class="hero-shot">
+      <picture class="phone wide">
+        <source media="(max-width: 640px)" srcset="../img/trim-hero-small.webp" width="1100" height="878">
+        <img src="../img/trim-hero.webp" width="2000" height="923" fetchpriority="high" alt="Modo de recorte sobre un vídeo de paracaidismo, con cinco clips numerados en la tira y un botón Save 5">
+      </picture>
+      <figcaption><strong>Cinco clips de un mismo vídeo, guardados juntos.</strong> <span>Márcalos en la tira y toca una sola vez.</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="band wrap speed" id="scrub">
+    <div>
+      <h2 class="display">Tu dedo marca la velocidad</h2>
+      <p class="lead">Desliza a la derecha para avanzar y a la izquierda para retroceder. La altura del dedo sobre la imagen decide la velocidad del vídeo.</p>
+      <p class="lead">Empieza abajo para llegar rápido a la parte que buscas. Luego sube, sin levantar el dedo, para avanzar fotograma a fotograma.</p>
+    </div>
+    <ul class="dial">
+      <li><b>0.05×</b><span>Arriba. Llega al fotograma exacto.</span></li>
+      <li><b>0.4×</b><span>En medio. Sigue un movimiento de cerca.</span></li>
+      <li><b>3×</b><span>Abajo. Cruza rápido un vídeo largo.</span></li>
+    </ul>
+    <figure class="scrub-shot">
+      <div class="phone wide"><img src="../img/freefall.webp" width="1800" height="830" loading="lazy" alt="Recorriendo un vídeo de paracaidismo en horizontal, con 0.52× y el tiempo junto a la imagen"></div>
+      <figcaption>Mientras deslizas, la velocidad y tu posición en el vídeo aparecen junto a la imagen.</figcaption>
+    </figure>
+  </section>
+
+  <section class="band wrap speed tunnel" id="tunnel">
+    <div>
+      <h2 class="display">Aprovecha más cada sesión de túnel</h2>
+      <p class="lead">Graba un vuelo con el móvil y analízalo antes del siguiente. Todos pueden ver lo que pasó mientras aún está fresco.</p>
+      <dl class="points">
+        <div><dt>Encuentra el momento exacto</dt><dd>Vuelve al punto donde una maniobra empezó a torcerse y recórrela fotograma a fotograma.</dd></div>
+        <div><dt>Míralo otra vez</dt><dd>Repite una transición hasta que todos la hayan visto, hasta a un cuarto de la velocidad normal.</dd></div>
+        <div><dt>Quédate con lo mejor</dt><dd>Divide una sesión entera en clips separados, uno por cada vuelo o maniobra.</dd></div>
+      </dl>
+    </div>
+    <div class="phone"><img src="../img/trim-portrait.webp" width="780" height="1691" loading="lazy" alt="Dos personas volando en un túnel de viento, con dos clips marcados en la tira inferior y un botón Save 2"></div>
+  </section>
+
+  <section class="band" id="trim">
+    <div class="strip" aria-hidden="true"><img src="../img/scrub/01.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/02.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/04.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/07.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/10.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/12.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/17.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/21.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/24.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/28.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/33.webp" alt="" width="960" height="540" loading="lazy"><img src="../img/scrub/37.webp" alt="" width="960" height="540" loading="lazy"><b style="left:4%;width:13%"><span>1</span></b><b style="left:24%;width:13%"><span>2</span></b><b class="on" style="left:44%;width:24%"><span>3</span></b><b style="left:76%;width:16%"><span>4</span></b></div>
+    <div class="wrap">
+      <div class="trim-head">
+        <h2 class="display">Quédate con lo que importa</h2>
+        <p class="lead">Marca todos los clips que quieras en un vídeo y guárdalos juntos en Fotos. El original nunca cambia.</p>
+      </div>
+      <div class="trim-shots">
+        <figure>
+          <div class="phone wide"><img src="../img/trim-whole.webp" width="1600" height="739" loading="lazy" alt="Modo de recorte recién abierto, con todo el vídeo seleccionado y Set start resaltado"></div>
+          <figcaption><strong>Encuentra el momento</strong> Arrastra la línea blanca hasta el fotograma correcto y toca Set start (inicio) y Set end (final).</figcaption>
+        </figure>
+        <figure>
+          <div class="phone wide"><img src="../img/trim-add.webp" width="1600" height="739" loading="lazy" alt="Cinco clips en la tira, con el quinto seleccionado"></div>
+          <figcaption><strong>Añade más y guárdalos todos</strong> Toca + Add clip y arrastra el nuevo a su sitio. Con un toque, cada clip se guarda como un vídeo propio en Fotos.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band wrap" id="controls">
+    <h2 class="display">Controles que no tapan la imagen</h2>
+    <p class="lead">Los botones se colocan en las franjas negras junto al vídeo siempre que hay espacio, y desaparecen mientras miras.</p>
+    <div class="phone wide controls-shot"><img src="../img/controls.webp" width="1800" height="830" loading="lazy" alt="Debriefed en horizontal, con los controles en las franjas negras a cada lado de un vídeo de paracaidismo"></div>
+    <dl class="tools">
+      <div><dt>Fotograma a fotograma</dt><dd>Avanza o retrocede un fotograma cada vez.</dd></div>
+      <div><dt>Bucle A/B</dt><dd>Marca dos puntos y repite la parte que hay entre ellos.</dd></div>
+      <div><dt>Velocidad de reproducción</dt><dd>Reproduce desde 0.25× hasta 4×.</dd></div>
+      <div><dt>Guardar un fotograma</dt><dd>Envía lo que ves a Fotos como imagen a resolución completa.</dd></div>
+      <div><dt>Zoom</dt><dd>Pellizca para ampliar hasta 5× y sigue recorriendo el vídeo.</dd></div>
+      <div><dt>Vibración</dt><dd>Nota un toque al cambiar de dirección o llegar al final.</dd></div>
+    </dl>
+  </section>
+
+  <section class="photo-band" id="private">
+    <img src="../img/exit.webp" width="1900" height="1075" loading="lazy" alt="Paracaidistas en la puerta de un avión, a punto de saltar">
+    <div class="wrap">
+      <h2 class="display">Tus vídeos se quedan en tu móvil</h2>
+      <p class="lead">Debriefed nunca se conecta a internet. Sin cuenta, sin seguimiento y sin nada que subir. <a href="privacy.html">Leer la política de privacidad</a></p>
+    </div>
+  </section>
+
+  <section class="band wrap help" id="help">
+    <div>
+      <h2 class="display">Aprende todos los controles</h2>
+      <p class="lead">El manual explica cada botón y cada gesto. Si te atascas, <a href="mailto:vistas.promo-7e@icloud.com">envía un correo</a>.</p>
+    </div>
+    <ul class="chapters">
+        <li><a href="support.html#start">Primeros pasos</a></li>
+        <li><a href="support.html#scrub">El gesto de recorrido</a></li>
+        <li><a href="support.html#top-bar">La barra superior</a></li>
+        <li><a href="support.html#bottom-bar">La barra inferior</a></li>
+        <li><a href="support.html#on-video">Gestos sobre el vídeo</a></li>
+        <li><a href="support.html#ab">Bucles A / B</a></li>
+        <li><a href="support.html#zoom">Ampliar y desplazar</a></li>
+        <li><a href="support.html#frame">Guardar un fotograma</a></li>
+        <li><a href="support.html#trim">Recortar clips</a></li>
+        <li><a href="support.html#orientation">Orientación</a></li>
+        <li><a href="support.html#haptics">Respuesta háptica</a></li>
+        <li><a href="support.html#settings">Ajustes</a></li>
+        <li><a href="support.html#tips">Consejos y solución de problemas</a></li>
+    </ul>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 David Haygarth</span>
+    <nav aria-label="Pie de página">
+      <a href="support.html">Manual</a>
+      <a href="privacy.html">Privacidad</a>
+      <a href="mailto:vistas.promo-7e@icloud.com">Contacto</a>
+      <a href="https://apps.apple.com/app/id6763054415">App Store</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
