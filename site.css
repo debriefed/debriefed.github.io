@@ -195,13 +195,23 @@ h1, h2, h3 { font-weight: 800; text-wrap: balance; margin: 0; }
 
 .strip { position: relative; display: flex; height: clamp(64px, 9vw, 120px); overflow: hidden; }
 .strip img { flex: 1 0 clamp(96px, 10vw, 190px); width: 0; height: 100%; object-fit: cover; }
-.strip::before, .strip::after { content: ''; position: absolute; top: 0; bottom: 0; background: rgba(0, 0, 0, 0.66); }
-.strip::before { left: 0; width: 28%; }
-.strip::after { right: 0; width: 34%; }
-.strip i { position: absolute; top: 0; bottom: 0; left: 28%; right: 34%; border: solid var(--amber); border-width: 4px 18px; border-radius: 9px; z-index: 1; }
-.strip i::before, .strip i::after { content: ''; position: absolute; top: 50%; width: 3px; height: 26px; margin-top: -13px; border-radius: 2px; background: rgba(0, 0, 0, 0.6); }
-.strip i::before { left: -11px; }
-.strip i::after { right: -11px; }
+/* Dims everything outside the four clips, which are placed in the page. */
+.strip::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  --dim: rgba(0, 0, 0, 0.68);
+  background: linear-gradient(90deg,
+    var(--dim) 4%, transparent 4% 17%, var(--dim) 17% 24%, transparent 24% 37%,
+    var(--dim) 37% 44%, transparent 44% 68%, var(--dim) 68% 76%, transparent 76% 92%, var(--dim) 92%);
+}
+.strip b { position: absolute; top: 0; bottom: 0; z-index: 1; display: grid; place-items: center; border: 2px solid rgba(255, 182, 39, 0.8); }
+.strip b.on { border: solid var(--amber); border-width: 4px clamp(10px, 1.3vw, 18px); border-radius: 9px; }
+.strip b.on::before, .strip b.on::after { content: ''; position: absolute; top: 50%; width: 3px; height: 26px; margin-top: -13px; border-radius: 2px; background: rgba(0, 0, 0, 0.6); }
+.strip b.on::before { left: calc(clamp(10px, 1.3vw, 18px) / -2 - 1.5px); }
+.strip b.on::after { right: calc(clamp(10px, 1.3vw, 18px) / -2 - 1.5px); }
+.strip span { display: grid; place-items: center; width: clamp(22px, 2.4vw, 32px); aspect-ratio: 1; border-radius: 50%; background: rgba(0, 0, 0, 0.78); color: var(--amber); font-size: clamp(13px, 1.3vw, 17px); line-height: 1; }
+.strip .on span { background: var(--amber); color: #000; }
 
 .trim-head { padding-top: clamp(40px, 5vw, 72px); }
 .trim-shots { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: clamp(24px, 3.4vw, 48px); margin-top: clamp(36px, 5vw, 64px); }
