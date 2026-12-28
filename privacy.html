@@ -3,128 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Debriefed — privacy policy</title>
-<meta name="description" content="Privacy policy for Debriefed.">
-<link rel="icon" href="icon.png" type="image/png">
+<title>Debriefed: privacy policy</title>
+<meta name="description" content="Debriefed never connects to the internet and collects no data. What it can access on your phone, and why.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Debriefed: privacy policy">
+<meta property="og:description" content="Debriefed never connects to the internet and collects no data. What it can access on your phone, and why.">
+<meta property="og:image" content="https://debriefed.github.io/img/share.jpg">
+<meta property="og:url" content="https://debriefed.github.io/privacy.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon-180.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@900&family=Manrope:wght@500;800&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #000000;
-    --bg-warm: #0E0A05;
-    --text: #F0EDE5;
-    --muted: #8A847A;
-    --amber: #FFB627;
-    --rule: rgba(240, 237, 229, 0.12);
-  }
-
-  * { box-sizing: border-box; }
-
-  html, body {
-    margin: 0;
-    padding: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
-    font-weight: 500;
-    font-size: 16px;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  body {
-    background: radial-gradient(ellipse at 50% -5%, var(--bg-warm) 0%, var(--bg) 60%);
-    min-height: 100vh;
-  }
-
-  .container {
-    max-width: 680px;
-    margin: 0 auto;
-    padding: 64px 28px 96px;
-  }
-
-  .wordmark {
-    font-family: 'Inter', sans-serif;
-    font-weight: 900;
-    font-size: 48px;
-    line-height: 1;
-    letter-spacing: -2px;
-    margin: 0 0 8px;
-    color: var(--text);
-  }
-
-  .subtitle {
-    color: var(--muted);
-    margin: 0 0 48px;
-    font-size: 15px;
-  }
-
-  h2 {
-    font-family: 'Manrope', sans-serif;
-    font-weight: 800;
-    font-size: 14px;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: var(--muted);
-    margin: 40px 0 16px;
-  }
-
-  h3 {
-    font-weight: 800;
-    font-size: 17px;
-    margin: 24px 0 10px;
-  }
-
-  p {
-    margin: 0 0 16px;
-    color: var(--text);
-  }
-
-  ul {
-    padding-left: 20px;
-    margin: 0 0 16px;
-  }
-
-  ul li {
-    margin-bottom: 10px;
-    color: var(--text);
-  }
-
-  a {
-    color: var(--amber);
-    text-decoration: none;
-    border-bottom: 1px solid transparent;
-  }
-
-  a:hover { border-bottom-color: var(--amber); }
-
-  .back {
-    display: inline-block;
-    margin-bottom: 32px;
-    font-size: 14px;
-    color: var(--muted);
-  }
-
-  footer {
-    margin-top: 72px;
-    padding-top: 24px;
-    border-top: 1px solid var(--rule);
-    font-size: 13px;
-    color: var(--muted);
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 12px;
-  }
-</style>
+<link rel="stylesheet" href="site.css">
+<script src="site.js"></script>
 </head>
 <body>
-  <main class="container">
-    <a class="back" href="support.html">← back to support</a>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Debriefed home">debrief<span class="ed">ed</span></a>
+    <button class="menu-button" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="./#scrub">Scrubbing</a>
+      <a href="./#trim">Trimming</a>
+      <a href="./#controls">Controls</a>
+      <a href="support.html">Manual</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a class="get" href="https://apps.apple.com/app/id6763054415">Get the app</a>
+    </nav>
+  </div>
+</header>
+<main id="content" class="wrap">
+  <div class="page-head">
+    <h1 class="display">Privacy policy</h1>
+  </div>
+  <div class="doc single">
+    <article>
 
-    <h1 class="wordmark">debriefed</h1>
-    <p class="subtitle">Privacy policy · last updated 26 December 2026</p>
+    <p class="updated">Last updated 26 December 2026</p>
 
     <p><strong>Debriefed collects nothing.</strong></p>
     <p>This is a deliberately short policy because there is very little to describe. Debriefed is a single-purpose video scrubbing tool that runs entirely on your device. It has no accounts, no servers, no analytics, and no tracking of any kind.</p>
@@ -161,11 +81,19 @@
 
     <h2>Contact</h2>
     <p>Questions or concerns: <a href="mailto:vistas.promo-7e@icloud.com">vistas.promo-7e@icloud.com</a>.</p>
-
-    <footer>
-      <span>Debriefed · v1.3</span>
-      <span>© 2026 David Haygarth</span>
-    </footer>
-  </main>
+    </article>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 David Haygarth</span>
+    <nav aria-label="Footer">
+      <a href="support.html">Manual</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:vistas.promo-7e@icloud.com">Contact</a>
+      <a href="https://apps.apple.com/app/id6763054415">App Store</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>

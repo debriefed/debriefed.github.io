@@ -3,269 +3,164 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Debriefed — variable-speed video scrubber for iPhone</title>
-<meta name="description" content="Debriefed is a variable-speed video scrubber for iPhone. Drag a finger across any clip — horizontal seeks through time, vertical sets the speed. Built for coaching debriefs.">
-<link rel="icon" href="icon.png" type="image/png">
+<title>Debriefed: variable-speed video scrubber for iPhone</title>
+<meta name="description" content="Drag a finger across a video to move through it. High on the screen is slow and precise, low is fast. Trim clips, loop and save frames.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Debriefed: variable-speed video scrubber for iPhone">
+<meta property="og:description" content="Drag a finger across a video to move through it. High on the screen is slow and precise, low is fast. Trim clips, loop and save frames.">
+<meta property="og:image" content="https://debriefed.github.io/img/share.jpg">
+<meta property="og:url" content="https://debriefed.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon-180.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@900&family=Manrope:wght@500;800&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #000000;
-    --bg-warm: #0E0A05;
-    --text: #F0EDE5;
-    --muted: #8A847A;
-    --amber: #FFB627;
-    --red: #FF4757;
-    --green: #2ED573;
-    --blue: #3B9BFF;
-    --rule: rgba(240, 237, 229, 0.12);
-  }
-
-  * { box-sizing: border-box; }
-
-  html, body {
-    margin: 0;
-    padding: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
-    font-weight: 500;
-    font-size: 16px;
-    line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-  }
-
-  body {
-    background: radial-gradient(ellipse at 50% -10%, var(--bg-warm) 0%, var(--bg) 60%);
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-  }
-
-  .container {
-    max-width: 720px;
-    margin: 0 auto;
-    padding: 72px 28px 40px;
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-  }
-
-  .hero {
-    margin-bottom: 56px;
-  }
-
-  .wordmark {
-    font-family: 'Inter', sans-serif;
-    font-weight: 900;
-    font-size: 96px;
-    line-height: 1;
-    letter-spacing: -5px;
-    margin: 0 0 24px;
-    color: var(--text);
-  }
-
-  .wordmark .ed {
-    color: rgba(255, 71, 87, 0.35);
-  }
-
-  .wordmark .f-kern {
-    letter-spacing: 2px;
-  }
-
-  .tachometer {
-    display: flex;
-    flex-direction: column;
-    gap: 14px;
-    margin: 8px 0 32px;
-  }
-
-  .tick-row {
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    height: 12px;
-  }
-
-  .tick {
-    width: 1.5px;
-    height: 6px;
-    background: rgba(240, 237, 229, 0.22);
-    border-radius: 1px;
-  }
-
-  .tick.major { height: 10px; }
-  .tick.r.major { background: var(--red); }
-  .tick.g.major { background: var(--green); }
-  .tick.b.major { background: var(--blue); }
-
-  .tagline {
-    font-size: 28px;
-    line-height: 1.2;
-    font-weight: 500;
-    color: var(--text);
-    margin: 0;
-    letter-spacing: -0.5px;
-  }
-
-  .tagline .climax {
-    font-family: 'Manrope', sans-serif;
-    font-weight: 800;
-    letter-spacing: -0.8px;
-  }
-
-  .tagline .climax .ed {
-    color: rgba(59, 155, 255, 0.5);
-  }
-
-  .pitch {
-    font-size: 17px;
-    color: var(--text);
-    margin: 0 0 40px;
-    max-width: 580px;
-  }
-
-  .pitch p {
-    margin: 0 0 14px;
-  }
-
-  .pitch p:last-child { margin: 0; }
-
-  .pitch strong { color: var(--text); font-weight: 800; }
-
-  .cta-row {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-bottom: 56px;
-  }
-
-  .cta {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 14px 22px;
-    border-radius: 12px;
-    font-family: 'Manrope', sans-serif;
-    font-weight: 800;
-    font-size: 15px;
-    letter-spacing: 0.3px;
-    text-decoration: none;
-    transition: transform 80ms, background 120ms, border-color 120ms;
-  }
-
-  .cta-primary {
-    background: var(--amber);
-    color: #0A0804;
-    box-shadow: 0 0 24px rgba(255, 182, 39, 0.35);
-  }
-
-  .cta-primary:hover {
-    transform: translateY(-1px);
-    box-shadow: 0 0 32px rgba(255, 182, 39, 0.5);
-  }
-
-  .cta-secondary {
-    color: var(--text);
-    border: 1px solid var(--rule);
-  }
-
-  .cta-secondary:hover {
-    border-color: rgba(240, 237, 229, 0.3);
-  }
-
-  .cta-secondary .arrow { color: var(--muted); }
-
-  footer {
-    margin-top: auto;
-    padding-top: 32px;
-    border-top: 1px solid var(--rule);
-    font-size: 13px;
-    color: var(--muted);
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 12px;
-  }
-
-  footer a {
-    color: var(--muted);
-    text-decoration: none;
-    border-bottom: 1px solid transparent;
-    transition: border-color 120ms, color 120ms;
-  }
-
-  footer a:hover {
-    color: var(--text);
-    border-bottom-color: rgba(240, 237, 229, 0.3);
-  }
-
-  @media (max-width: 560px) {
-    .wordmark { font-size: 68px; letter-spacing: -3px; }
-    .tagline { font-size: 22px; }
-    .pitch { font-size: 16px; }
-    .container { padding: 56px 24px 32px; }
-  }
-</style>
+<link rel="stylesheet" href="site.css">
+<script src="site.js"></script>
+<link rel="preload" as="image" href="img/scrub/00.webp">
 </head>
 <body>
-  <main class="container">
-    <div class="hero">
-      <h1 class="wordmark">debrie<span class="f-kern">f</span><span class="ed">ed</span></h1>
-
-      <div class="tachometer" aria-hidden="true">
-        <div class="tick-row">
-          <span class="tick major r"></span>
-          <span class="tick"></span><span class="tick"></span><span class="tick"></span><span class="tick"></span>
-          <span class="tick major r"></span>
-          <span class="tick"></span><span class="tick"></span><span class="tick"></span><span class="tick"></span>
-          <span class="tick major r"></span>
-          <span class="tick"></span><span class="tick"></span><span class="tick"></span><span class="tick"></span>
-          <span class="tick major r"></span>
-          <span class="tick"></span><span class="tick"></span><span class="tick"></span><span class="tick"></span>
-          <span class="tick major r"></span>
-        </div>
-        <div class="tick-row">
-          <span class="tick major g"></span>
-          <span class="tick"></span><span class="tick"></span>
-          <span class="tick major g"></span>
-          <span class="tick"></span><span class="tick"></span>
-          <span class="tick major g"></span>
-          <span class="tick"></span><span class="tick"></span>
-          <span class="tick major g"></span>
-          <span class="tick"></span><span class="tick"></span>
-          <span class="tick major g"></span>
-        </div>
-        <div class="tick-row">
-          <span class="tick major b"></span>
-          <span class="tick"></span>
-          <span class="tick major b"></span>
-          <span class="tick"></span>
-          <span class="tick major b"></span>
-          <span class="tick"></span>
-          <span class="tick major b"></span>
-        </div>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Debriefed home">debrief<span class="ed">ed</span></a>
+    <button class="menu-button" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav class="menu" id="menu" aria-label="Main">
+      <a href="#scrub">Scrubbing</a>
+      <a href="#trim">Trimming</a>
+      <a href="#controls">Controls</a>
+      <a href="support.html">Manual</a>
+      <a href="privacy.html">Privacy</a>
+      <a class="get" href="https://apps.apple.com/app/id6763054415">Get the app</a>
+    </nav>
+  </div>
+</header>
+<main id="content">
+  <section class="hero wrap">
+    <div class="hero-top">
+      <h1 class="wordmark">debrie<span class="f">f</span><span class="ed">ed</span></h1>
+      <div class="hero-copy">
+        <p class="tagline">every frame in reach,<br><strong>every frame debriefed</strong></p>
+        <p>A video scrubber for people who study footage. Drag one finger to move through time, and slide it up or down to change the speed.</p>
+        <div class="hero-actions"><a class="button" href="https://apps.apple.com/app/id6763054415">Get it on the App Store</a><span class="requires">iOS 16.4 or later</span></div>
       </div>
-
-      <p class="tagline">every frame in reach,<br><span class="climax">every frame debrie<span class="ed">fed</span></span></p>
     </div>
 
-    <div class="pitch">
-      <p>Debriefed is a <strong>variable-speed video scrubber for iPhone</strong>. Drag one finger across any clip from your Photos library — horizontal movement seeks through time, your vertical position on the screen sets the speed. High up is fine, frame-accurate control; low down rips across the whole clip.</p>
-      <p>It's a single-purpose tool for people who pore over footage: skydiving coaches, sports technique review, musicians, film students. Nothing connects to the internet, nothing gets tracked, nothing leaves your phone.</p>
-      <p><strong>New in 1.3:</strong> trim mode. Cut out the moments that matter, as many as you like from one video, and save each to Photos as its own clip. Your original stays untouched. Requires iOS 16.4 or later.</p>
-    </div>
+    <figure class="demo">
+      <div class="demo-phone">
+        <div class="demo-hud" aria-hidden="true">
+          <span class="demo-speed">1.00×</span>
+          <div class="demo-time"><b class="demo-now">0:01</b> <span>/ 0:59</span></div>
+          <div class="demo-progress"><i></i></div>
+        </div>
+        <div class="demo-video" role="slider" tabindex="0" aria-label="Scrub through a skydive" aria-valuemin="1" aria-valuemax="39" aria-valuenow="1">
+          <img src="img/scrub/00.webp" width="960" height="540" alt="" draggable="false">
+          <canvas></canvas>
+          <div class="demo-finger"></div>
+        </div>
+        <div class="demo-scale" aria-hidden="true"><span>slow</span><span>fast</span></div>
+      </div>
+      <figcaption>
+        <strong>Try it: drag sideways across the picture, high or low.</strong>
+        <span>This demo uses about one picture a second. The app shows every frame.</span>
+      </figcaption>
+    </figure>
+  </section>
 
-    <div class="cta-row">
-      <a class="cta cta-secondary" href="support.html">User manual &amp; support <span class="arrow">→</span></a>
-      <a class="cta cta-secondary" href="privacy.html">Privacy policy <span class="arrow">→</span></a>
+  <section class="band wrap speed" id="scrub">
+    <div>
+      <h2 class="display">Your finger sets the speed</h2>
+      <p class="lead">Start low to race to the right part of the video. Slide up without lifting your finger, and you're moving a frame at a time.</p>
+      <ul class="dial">
+        <li><b>0.05×</b><span>At the top. Land on the exact frame.</span></li>
+        <li><b>0.4×</b><span>Halfway. Follow a movement closely.</span></li>
+        <li><b>3×</b><span>At the bottom. Cross a long video quickly.</span></li>
+      </ul>
     </div>
+    <div class="phone"><img src="img/ride.webp" width="780" height="1691" loading="lazy" alt="Debriefed in portrait, with a video filling the screen and the controls above and below it"></div>
+  </section>
 
-    <footer>
-      <span>Debriefed · v1.3</span>
-      <span>© 2026 David Haygarth · <a href="mailto:vistas.promo-7e@icloud.com">contact</a></span>
-    </footer>
-  </main>
+  <section class="band" id="trim">
+    <div class="strip" aria-hidden="true"><img src="img/scrub/01.webp" alt="" width="960" height="540" loading="lazy"><img src="img/scrub/02.webp" alt="" width="960" height="540" loading="lazy"><img src="img/scrub/04.webp" alt="" width="960" height="540" loading="lazy"><img src="img/scrub/07.webp" alt="" width="960" height="540" loading="lazy"><img src="img/scrub/10.webp" alt="" width="960" height="540" loading="lazy"><img src="img/scrub/12.webp" alt="" width="960" height="540" loading="lazy"><img src="img/scrub/17.webp" alt="" width="960" height="540" loading="lazy"><img src="img/scrub/21.webp" alt="" width="960" height="540" loading="lazy"><img src="img/scrub/24.webp" alt="" width="960" height="540" loading="lazy"><img src="img/scrub/28.webp" alt="" width="960" height="540" loading="lazy"><img src="img/scrub/33.webp" alt="" width="960" height="540" loading="lazy"><img src="img/scrub/37.webp" alt="" width="960" height="540" loading="lazy"><i></i></div>
+    <div class="wrap">
+      <div class="trim-head">
+        <h2 class="display">Keep the parts that matter</h2>
+        <p class="lead">Mark as many clips as you like in one video and save them all to Photos together. The original is never changed.</p>
+      </div>
+      <div class="trim-shots">
+        <figure>
+          <div class="phone"><img src="img/trim-one.webp" width="780" height="1691" loading="lazy" alt="Trim mode with one clip selected between two amber handles"></div>
+          <figcaption><strong>Set a start and an end</strong> Drag the handles, or scrub to the frame and tap.</figcaption>
+        </figure>
+        <figure>
+          <div class="phone"><img src="img/trim-three.webp" width="780" height="1691" loading="lazy" alt="Trim mode with three numbered clips on the strip"></div>
+          <figcaption><strong>Add more clips</strong> Each one is numbered on the strip.</figcaption>
+        </figure>
+        <figure>
+          <div class="phone"><img src="img/trim-four.webp" width="780" height="1691" loading="lazy" alt="Trim mode with four clips and a Save 4 button"></div>
+          <figcaption><strong>Save them in one go</strong> Every clip becomes its own video in Photos.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="band wrap" id="controls">
+    <h2 class="display">Controls that stay off the picture</h2>
+    <p class="lead">Buttons sit in the black bands beside your video whenever there's room, and fade away while you watch.</p>
+    <div class="phone wide controls-shot"><img src="img/controls.webp" width="1800" height="830" loading="lazy" alt="Debriefed in landscape, with controls in the black bands either side of a skydiving video"></div>
+    <dl class="tools">
+      <div><dt>Frame by frame</dt><dd>Step forward or back one frame at a time.</dd></div>
+      <div><dt>A/B loop</dt><dd>Mark two points and repeat the part between them.</dd></div>
+      <div><dt>Playback speed</dt><dd>Play from 0.25× up to 4×.</dd></div>
+      <div><dt>Save a frame</dt><dd>Send what you see to Photos as a full-resolution picture.</dd></div>
+      <div><dt>Zoom</dt><dd>Pinch up to 5×, and keep scrubbing while you're zoomed in.</dd></div>
+      <div><dt>Haptics</dt><dd>Feel a tick when you change direction or reach the end.</dd></div>
+    </dl>
+  </section>
+
+  <section class="photo-band" id="private">
+    <img src="img/exit.webp" width="1900" height="1075" loading="lazy" alt="Skydivers in the doorway of a plane, about to jump">
+    <div class="wrap">
+      <h2 class="display">Your footage stays on your phone</h2>
+      <p class="lead">Debriefed never connects to the internet. There's no account, no tracking and nothing to upload. <a href="privacy.html">Read the privacy policy</a></p>
+    </div>
+  </section>
+
+  <section class="band wrap help" id="help">
+    <div>
+      <h2 class="display">Learn every control</h2>
+      <p class="lead">The manual covers each button and gesture. If you're stuck, <a href="mailto:vistas.promo-7e@icloud.com">send an email</a>.</p>
+    </div>
+    <ul class="chapters">
+        <li><a href="support.html#start">Getting started</a></li>
+        <li><a href="support.html#scrub">The scrub gesture</a></li>
+        <li><a href="support.html#top-bar">Top bar reference</a></li>
+        <li><a href="support.html#bottom-bar">Bottom bar reference</a></li>
+        <li><a href="support.html#on-video">On-video gestures</a></li>
+        <li><a href="support.html#ab">A / B loops</a></li>
+        <li><a href="support.html#zoom">Zoom and pan</a></li>
+        <li><a href="support.html#frame">Saving a frame</a></li>
+        <li><a href="support.html#trim">Trimming clips</a></li>
+        <li><a href="support.html#orientation">Orientation</a></li>
+        <li><a href="support.html#haptics">Haptic feedback</a></li>
+        <li><a href="support.html#settings">Settings</a></li>
+        <li><a href="support.html#tips">Tips &amp; troubleshooting</a></li>
+    </ul>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>© 2026 David Haygarth</span>
+    <nav aria-label="Footer">
+      <a href="support.html">Manual</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:vistas.promo-7e@icloud.com">Contact</a>
+      <a href="https://apps.apple.com/app/id6763054415">App Store</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>
