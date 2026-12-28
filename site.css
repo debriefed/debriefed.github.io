@@ -336,5 +336,5 @@ h1, h2, h3 { font-weight: 800; text-wrap: balance; margin: 0; }
 }
 
 @media (min-width: 801px) {
-  .tunnel > .phone { order: -1; }
+  .uses > .phone { order: -1; }
 }
