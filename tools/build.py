@@ -70,6 +70,10 @@ def finish(html, code, page):
     html = html.replace('<html lang="en">', f'<html lang="{code}">')
     html = re.sub(r'(<meta property="og:url" content=")[^"]+', lambda m: m[1] + address(code, page), html)
     if code != 'en':
+        # Browsers offer to turn these pages back into the reader's own language,
+        # which spoils them. The English pages can still be translated.
+        html = html.replace(f'<html lang="{code}">', f'<html lang="{code}" translate="no" class="notranslate">')
+        html = html.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="google" content="notranslate">')
         html = re.sub(r'((?:href|src|srcset)=")(?=(?:img/|site\.))', r'\1../', html)
         assert not re.search(r'["\s,](?:img/|site\.)', html), f'{page}: a file path was missed'
     menu_end = html.index('</nav>') + len('</nav>')
