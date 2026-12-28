@@ -168,6 +168,7 @@ h1, h2, h3 { font-weight: 800; text-wrap: balance; margin: 0; }
 
 .band { padding-top: var(--gap); }
 
+.speed > .dial { margin: 0; align-self: end; }
 .scrub-shot { grid-column: 1 / -1; min-width: 0; margin: clamp(16px, 3vw, 40px) 0 0; }
 .scrub-shot figcaption { margin-top: 16px; font-size: 15px; color: var(--muted); }
 .speed { display: grid; grid-template-columns: 1fr 1fr; gap: 40px clamp(40px, 7vw, 112px); align-items: center; }
@@ -203,9 +204,8 @@ h1, h2, h3 { font-weight: 800; text-wrap: balance; margin: 0; }
 .strip i::after { right: -11px; }
 
 .trim-head { padding-top: clamp(40px, 5vw, 72px); }
-.trim-shots { display: grid; grid-template-columns: 2.1fr 1fr; align-items: start; gap: clamp(24px, 3.4vw, 48px); margin-top: clamp(36px, 5vw, 64px); }
+.trim-shots { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: clamp(24px, 3.4vw, 48px); margin-top: clamp(36px, 5vw, 64px); }
 .trim-shots figure { margin: 0; min-width: 0; }
-.trim-shots .upright { grid-column: 2; grid-row: 1 / span 2; }
 .trim-shots figcaption { margin-top: 18px; text-wrap: pretty; }
 .trim-shots figcaption strong { display: block; font-size: 19px; letter-spacing: -0.01em; }
 
@@ -215,8 +215,6 @@ h1, h2, h3 { font-weight: 800; text-wrap: balance; margin: 0; }
 }
 @media (max-width: 640px) {
   .trim-shots { grid-template-columns: 1fr; gap: 40px; }
-  .trim-shots .upright { grid-column: 1; grid-row: auto; }
-  .trim-shots .upright .phone { max-width: 280px; }
 }
 
 .controls-shot { margin-top: clamp(36px, 5vw, 64px); }
