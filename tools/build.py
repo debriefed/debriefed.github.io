@@ -50,7 +50,7 @@ def picker(code, page):
         items += f'\n        <li><a href="{href}" lang="{c}" hreflang="{c}"{here}>{flag(c)}{label}</a></li>'
     return f'''
     <!-- languages -->
-    <details class="languages">
+    <details class="languages notranslate" translate="no">
       <summary aria-label="{word}: {name}">{flag(code)}{name}</summary>
       <ul>{items}
       </ul>

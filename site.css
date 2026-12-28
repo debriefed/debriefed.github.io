@@ -60,6 +60,7 @@ strong { font-weight: 800; }
 
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; height: var(--header); }
 
+.brand, .wordmark { white-space: nowrap; }
 .brand {
   font: 900 25px/1 'Inter', sans-serif;
   letter-spacing: -0.05em;
