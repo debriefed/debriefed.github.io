@@ -329,6 +329,8 @@ h1, h2, h3 { font-weight: 800; text-wrap: balance; margin: 0; }
 @media (max-width: 960px) {
   .doc { grid-template-columns: minmax(0, 720px); }
   .toc { position: static; max-height: none; border: 1px solid var(--rule); border-radius: 14px; }
+  /* Folded from the first paint, so the page does not jump when the script closes it. */
+  .js .toc:not(.ready) ul { display: none; }
   .toc summary { display: block; padding: 14px 18px; font-weight: 800; font-size: 17px; cursor: pointer; }
   .toc ul { padding: 0 18px 14px; }
   .toc a { border: 0; padding: 9px 0; font-size: 16px; color: var(--text); }
