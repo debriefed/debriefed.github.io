@@ -74,8 +74,9 @@ def finish(html, code, page):
         # which spoils them. The English pages can still be translated.
         html = html.replace(f'<html lang="{code}">', f'<html lang="{code}" translate="no" class="notranslate">')
         html = html.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="google" content="notranslate">')
-        html = re.sub(r'((?:href|src|srcset)=")(?=(?:img/|site\.))', r'\1../', html)
-        assert not re.search(r'["\s,](?:img/|site\.)', html), f'{page}: a file path was missed'
+        html = re.sub(r'(?<=["\s,])(?=(?:img/|fonts/|site\.))', '../', html)
+    if code == 'ru':
+        html = html.replace('fonts/manrope-latin.woff2', 'fonts/manrope-cyrillic.woff2')
     menu_end = html.index('</nav>') + len('</nav>')
     html = html[:menu_end] + picker(code, page) + html[menu_end:]
     return html.replace('\n</head>', alternates(code, page) + '\n</head>')
