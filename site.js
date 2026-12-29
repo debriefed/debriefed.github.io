@@ -42,6 +42,7 @@ function contents(toc) {
   const wide = matchMedia('(min-width: 961px)');
   const fold = () => { toc.open = wide.matches; };
   fold();
+  toc.classList.add('ready');
   wide.addEventListener('change', fold);
   toc.addEventListener('click', (e) => {
     if (e.target.closest('a') && !wide.matches) toc.open = false;
