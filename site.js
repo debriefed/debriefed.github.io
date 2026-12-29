@@ -39,7 +39,7 @@ addEventListener('DOMContentLoaded', () => {
 // The manual's contents: folded away on small screens, and marks the section
 // being read on large ones.
 function contents(toc) {
-  const wide = matchMedia('(min-width: 961px)');
+  const wide = matchMedia('(min-width: 60.0625em)');
   const fold = () => { toc.open = wide.matches; };
   fold();
   toc.classList.add('ready');
