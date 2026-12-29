@@ -102,7 +102,7 @@
       <h2>Getting started</h2>
       <p>Debriefed needs an iPhone running iOS 16.4 or later.</p>
       <ol>
-        <li>Open Debriefed. Tap <strong>Choose a video</strong>. iOS will ask for permission to read your Photos library — this is required for the picker to show you anything. Grant it.</li>
+        <li>Open Debriefed. Tap <strong>Choose a video</strong>. iOS will ask for permission to read your Photos library, so Debriefed can list your videos. Grant it.</li>
         <li>Pick any video. It loads straight into the player.</li>
         <li>Drag your finger across the video to scrub. Try a slow drag near the top of the screen, then the same drag near the bottom, to feel how vertical position changes your speed.</li>
         <li>Tap the video to show or hide the control bars.</li>
@@ -138,7 +138,7 @@
 
       <div class="reference">
         <div class="control">Close<small>× icon, top left</small></div>
-        <div class="desc"><p>Closes the video and takes you straight back to your video list — the Photos picker reopens so you can choose another clip. Cancel the picker to land on the home screen instead. Your zoom and loop markers reset — the next video starts fresh.</p></div>
+        <div class="desc"><p>Closes the video and takes you back to your videos, with the one you just had open marked <strong>Last opened</strong>. The button stays on screen when the other controls hide. Clips you have marked are kept. Your zoom and loop markers reset.</p></div>
       </div>
 
       <div class="reference">
@@ -293,7 +293,7 @@
         <li>Tap the video or the play button to preview. Inside a clip, playback stops at its end.</li>
         <li>Tap <strong>Save</strong>. Keep Debriefed open until you see <em>Clip saved to Photos</em>. Longer clips take longer.</li>
       </ol>
-      <p>You can also drag the amber handles straight to where you want them. The button to use next is highlighted. Tap <strong>Cancel</strong> to leave without saving.</p>
+      <p>You can also drag the amber handles straight to where you want them. The button to use next is highlighted. Tap <strong>Done</strong> to leave trim mode. Your clips are kept for next time, even if you close the video or the app, and the scissors turn amber to show it.</p>
 
 <figure class="shot"><div class="phone wide"><img src="img/trim-whole.webp" width="1600" height="739" loading="lazy" alt="Trim mode just opened, with the whole video selected and Set start highlighted"></div><figcaption>Trim mode when it opens. Set start is highlighted because it comes next.</figcaption></figure>
 
@@ -307,7 +307,7 @@
 
 <figure class="shot"><div class="phone wide"><img src="img/trim-select.webp" width="1600" height="739" loading="lazy" alt="Five clips on the strip, with the second selected and a Save 5 button"></div><figcaption>Five clips, with the second one selected.</figcaption></figure>
 
-      <p>Tap a clip, or use the arrows, to select it. Moving the white line into a clip selects it too. The bin removes the selected clip, and the curved arrow undoes your last change. Clips can't overlap.</p>
+      <p>Tap a clip, or use the arrows, to select it. Moving the white line into a clip selects it too. The bin removes the selected clip or clears them all, and the curved arrow undoes your last change. Clips can't overlap.</p>
       <p>Each clip is saved as its own video, dated to the moment it was filmed. If any can't be saved, they stay on the strip so you can tap <strong>Save</strong> to try again.</p>
 
 <figure class="shot tall"><div class="phone"><img src="img/trim-portrait.webp" width="780" height="1691" loading="lazy" alt="Trim mode in portrait, with two clips and a Save 2 button"></div><figcaption>In portrait, the controls sit below the video.</figcaption></figure>
@@ -379,7 +379,7 @@
       <p>Debriefed can decode anything iOS natively supports — MP4 (H.264 / H.265), MOV, HEVC. If a clip plays in the stock Photos app, it'll play here. If it doesn't play in Photos either, the file is likely corrupt or uses an unsupported codec.</p>
 
       <h3>Does it remember the last video I watched?</h3>
-      <p>No. Every session starts by picking a clip, and when you close a video the picker reopens so you can choose the next one. An earlier beta had a Resume feature but iOS's Photos sandboxing made it unreliable — it worked most of the time and silently failed the rest. Picking again is one tap, and we'd rather have a feature that's always right than one that mostly works.</p>
+      <p>Yes, from version 1.4. The last video you opened is outlined in your list and marked <strong>Last opened</strong>. Videos with clips you have marked show amber scissors, and the clips are there when you open the video again. For albums and search, tap the magnifying glass.</p>
 
       <h3>Can I trim a clip in Debriefed?</h3>
       <p>Yes, from version 1.3. Tap the scissors in the player — see <a href="#trim">Trimming clips</a>. You can cut several clips from one video. If you don't see the scissors, or your trim screen looks different from the pictures here, update Debriefed from the App Store.</p>

@@ -70,7 +70,7 @@
   <div class="doc single">
     <article>
 
-    <p class="updated">Last updated 26 December 2026</p>
+    <p class="updated">Last updated 29 December 2026</p>
 
     <p><strong>Debriefed collects nothing.</strong></p>
     <p>This is a deliberately short policy because there is very little to describe. Debriefed is a single-purpose video scrubbing tool that runs entirely on your device. It has no accounts, no servers, no analytics, and no tracking of any kind.</p>
@@ -78,17 +78,19 @@
     <h2>What Debriefed accesses on your device</h2>
     <h3>iPhone</h3>
     <ul>
-      <li><strong>Photos library — read:</strong> requested the first time you pick a video, so iOS can show you the video picker. The picked video is played back locally; nothing about it is transmitted anywhere.</li>
+      <li><strong>Photos library — read:</strong> requested the first time you choose a video, so Debriefed can list your videos and play the one you open. This happens on your phone; nothing about your videos is transmitted anywhere. You can allow only some videos, or none and pick one at a time.</li>
       <li><strong>Photos library — add-only:</strong> requested the first time you save a frame or a trimmed clip. Debriefed adds the photos or videos you save to your Photos library and accesses nothing else there.</li>
     </ul>
     <p>These are the only permissions Debriefed ever requests on iPhone. Both are iOS-native permission prompts; Debriefed cannot bypass them and never receives raw access beyond what you grant.</p>
 
     <h3>Android</h3>
     <ul>
-      <li><strong>Choosing a video:</strong> Debriefed uses Android's own photo picker, which needs no permission. Debriefed only sees the video you pick, and plays it on your device.</li>
+      <li><strong>Choosing a video:</strong> Android asks for access to your videos the first time, so Debriefed can list them and play the one you open. This happens on your phone. You can allow only some videos on recent versions of Android. If you don't allow access, you can still pick one video at a time with Android's own picker.</li>
       <li><strong>Saving a frame or clip:</strong> on Android 13 and later this needs no permission. On older versions, Android asks for storage access the first time you save. Debriefed uses it only to save your photos and clips.</li>
     </ul>
     <p>The Android app also uses two permissions that Android grants without asking: one to vibrate the phone, and one that can keep it awake while a video plays. It does not have permission to use the internet.</p>
+
+    <p>Debriefed remembers your settings, the clips you have marked and which video you opened last. This is kept in the app on your phone.</p>
 
     <h2>What Debriefed does <em>not</em> do</h2>
     <ul>
