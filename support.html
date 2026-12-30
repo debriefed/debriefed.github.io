@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Debriefed: user manual</title>
-<meta name="description" content="How to use Debriefed, the variable-speed video scrubber for iPhone: scrubbing, trimming clips, loops, zoom and settings.">
+<meta name="description" content="How to use Debriefed for iPhone: cutting clips, scrubbing, saving frames, loops, zoom and settings.">
 <meta name="theme-color" content="#000000">
 <meta property="og:title" content="Debriefed: user manual">
-<meta property="og:description" content="How to use Debriefed, the variable-speed video scrubber for iPhone: scrubbing, trimming clips, loops, zoom and settings.">
+<meta property="og:description" content="How to use Debriefed for iPhone: cutting clips, scrubbing, saving frames, loops, zoom and settings.">
 <meta property="og:image" content="https://debriefed.github.io/img/share.jpg">
 <meta property="og:url" content="https://debriefed.github.io/support.html">
 <meta name="twitter:card" content="summary_large_image">
@@ -38,9 +38,9 @@
       <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
     </button>
     <nav class="menu" id="menu" aria-label="Main">
+      <a href="./#trim">Trimming</a>
       <a href="./#scrub">Scrubbing</a>
       <a href="./#uses">Uses</a>
-      <a href="./#trim">Trimming</a>
       <a href="./#controls">Controls</a>
       <a href="support.html" aria-current="page">Manual</a>
       <a href="privacy.html">Privacy</a>
@@ -93,8 +93,8 @@
     <article>
       <section id="overview">
       <h2>What Debriefed does</h2>
-      <p>Debriefed is a variable-speed video scrubber for iPhone. You pick any clip from your Photos library, and then drag a single finger across the video to move through it — <strong>horizontal</strong> movement seeks through time, <strong>vertical</strong> position on the screen sets the speed. High up gives you fine, one-twentieth-speed control for landing on an exact frame. Low down lets you rip across a long clip at 3× real time.</p>
-      <p>The mental model is a variable-speed jog wheel from a professional video deck: you're always in direct, continuous control, and you get to decide how coarse or fine that control is moment to moment.</p>
+      <p>Debriefed is an iPhone app for getting what you need out of a video. Cut one long recording into as many clips as you like and save them all together, save single frames as pictures, repeat a section, slow it down or zoom in.</p>
+      <p>To find the right moment, drag a finger across the video. <strong>Horizontal</strong> movement goes through time, and <strong>vertical</strong> position sets the speed, from one-twentieth speed at the top, for landing on an exact frame, to 3× at the bottom, for crossing a long video.</p>
       <p>Use it for anything worth a closer look: sport, dance, music practice, film study, or a moment that was over too quickly.</p>
       </section>
 
@@ -103,19 +103,20 @@
       <p>Debriefed needs an iPhone running iOS 16.4 or later.</p>
       <ol>
         <li>Open Debriefed. Tap <strong>Choose a video</strong>. iOS will ask for permission to read your Photos library, so Debriefed can list your videos. Grant it.</li>
-        <li>Pick any video. It loads straight into the player.</li>
+        <li>Your videos are listed with the date and length of each. Pick one and it loads straight into the player.</li>
         <li>Drag your finger across the video to scrub. Try a slow drag near the top of the screen, then the same drag near the bottom, to feel how vertical position changes your speed.</li>
         <li>Tap the video to show or hide the control bars.</li>
+        <li>To cut clips: show the controls and tap the scissors. Mark as many clips as you like, then tap <strong>Save</strong> to send them all to Photos. <a href="#trim">Trimming clips</a> has the details.</li>
         <li>To save a frame: scrub to the moment you want, show the controls, and tap the camera icon. iOS will ask once for permission to add to Photos; grant it, and the JPEG lands in your Photos library.</li>
       </ol>
       <div class="callout">
-        <p><strong>That's the whole app.</strong> Every other feature — trimming, A/B loops, zoom, rate change, frame-stepping — is optional polish on top of the core scrub gesture. You can ignore them entirely and still get what the app is built to do.</p>
+        <p><strong>That's enough to get started.</strong> Loops, zoom, playback speed and frame-by-frame steps are there when you need them.</p>
       </div>
       </section>
 
       <section id="scrub">
       <h2>The scrub gesture</h2>
-      <p>The scrub gesture is the thing Debriefed exists for, so it's worth understanding in detail.</p>
+      <p>Scrubbing is how you find a moment in a video, so it's worth understanding in detail.</p>
       <p>While your finger is down on the video, two things are tracked:</p>
       <ul>
         <li><strong>Horizontal travel.</strong> Every pixel your finger moves left or right translates into a seek through the clip.</li>
